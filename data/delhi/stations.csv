@@ -1,0 +1,262 @@
+id,name
+1,Rithala
+2,Rohini West
+3,Rohini East
+4,Pitampura
+5,Kohat Enclave
+6,Netaji Subhash Place
+7,Keshav Puram
+8,Kanhaiya Nagar
+9,Inderlok
+10,Shastri Nagar
+11,Pratap Nagar
+12,Pulbangash
+13,Tis Hazari
+14,Kashmere Gate
+15,Shastri Park
+16,Seelampur
+17,Welcome
+18,Shahdara
+19,Mansarovar Park
+20,Jhilmil
+21,Dilshad Garden
+22,Shaheed Nagar
+23,Raj Bagh
+24,Major Mohit Sharma Rajendra Nagar
+25,Shyam Park
+26,Mohan Nagar
+27,Arthala
+28,Hindon River
+29,Shaheed Sthal (New Bus Adda)
+30,Samaypur Badli
+31,Rohini Sector 18-19
+32,Haiderpur Badli Mor
+33,Jahangirpuri
+34,Adarsh Nagar
+35,Azadpur
+36,Model Town
+37,Guru Tegh Bahadur Nagar
+38,Vishwavidyalaya
+39,Vidhan Sabha
+40,Civil Lines
+41,Chandni Chowk
+42,Chawri Bazar
+43,New Delhi
+44,Rajiv Chowk
+45,Patel Chowk
+46,Central Secretariat
+47,Udyog Bhawan
+48,Lok Kalyan Marg
+49,Jor Bagh
+50,Dilli Haat INA
+51,AIIMS
+52,Green Park
+53,Hauz Khas
+54,Malviya Nagar
+55,Saket
+56,Qutab Minar
+57,Chhatarpur
+58,Sultanpur
+59,Ghitorni
+60,Arjan Garh
+61,Guru Dronacharya
+62,Sikanderpur
+63,MG Road
+64,IFFCO Chowk
+65,HUDA City Centre
+66,Dwarka Sector 21
+67,Dwarka Sector 8
+68,Dwarka Sector 9
+69,Dwarka Sector 10
+70,Dwarka Sector 11
+71,Dwarka Sector 12
+72,Dwarka Sector 13
+73,Dwarka Sector 14
+74,Dwarka
+75,Dwarka Mor
+76,Nawada
+77,Uttam Nagar West
+78,Uttam Nagar East
+79,Janakpuri West
+80,Janakpuri East
+81,Tilak Nagar
+82,Subhash Nagar
+83,Tagore Garden
+84,Rajouri Garden
+85,Ramesh Nagar
+86,Moti Nagar
+87,Kirti Nagar
+88,Shadipur
+89,Patel Nagar
+90,Rajendra Place
+91,Karol Bagh
+92,Jhandewalan
+93,RK Ashram Marg
+94,Barakhamba Road
+95,Mandi House
+96,Supreme Court
+97,Indraprastha
+98,Yamuna Bank
+99,Akshardham
+100,Mayur Vihar Phase 1
+101,Mayur Vihar Extension
+102,New Ashok Nagar
+103,Noida Sector 15
+104,Noida Sector 16
+105,Noida Sector 18
+106,Botanical Garden
+107,Golf Course
+108,Noida City Centre
+109,Noida Sector 34
+110,Noida Sector 52
+111,Noida Sector 61
+112,Noida Sector 59
+113,Noida Sector 62
+114,Noida Electronic City
+115,Laxmi Nagar
+116,Nirman Vihar
+117,Preet Vihar
+118,Karkarduma
+119,Anand Vihar ISBT
+120,Kaushambi
+121,Vaishali
+122,Ashok Park Main
+123,Punjabi Bagh
+124,Shivaji Park
+125,Madipur
+126,Paschim Vihar East
+127,Paschim Vihar West
+128,Peera Garhi
+129,Udyog Nagar
+130,Maharaja Surajmal Stadium
+131,Nangloi
+132,Nangloi Railway Station
+133,Rajdhani Park
+134,Mundka
+135,Mundka Industrial Area
+136,Ghevra
+137,Tikri Kalan
+138,Tikri Border
+139,Pandit Shree Ram Sharma
+140,Bahadurgarh City
+141,Brigadier Hoshiar Singh
+142,Satguru Ram Singh Marg
+143,Lal Quila
+144,Jama Masjid
+145,Delhi Gate
+146,ITO
+147,Janpath
+148,Khan Market
+149,JLN Stadium
+150,Jangpura
+151,Lajpat Nagar
+152,Moolchand
+153,Kailash Colony
+154,Nehru Place
+155,Kalkaji Mandir
+156,Govind Puri
+157,Harkesh Nagar Okhla
+158,Jasola Apollo
+159,Sarita Vihar
+160,Mohan Estate
+161,Tughlakabad
+162,Badarpur Border
+163,Sarai
+164,NHPC Chowk
+165,Mewala Maharajpur
+166,Faridabad Sector 28
+167,Badkal Mor
+168,Old Faridabad
+169,Neelam Chowk Ajronda
+170,Bata Chowk
+171,Escorts Mujesar
+172,Sant Surdas (Sihi)
+173,Raja Nahar Singh
+174,Majlis Park
+175,Shalimar Bagh
+176,Shakurpur
+177,Punjabi Bagh West
+178,ESI Hospital
+179,Mayapuri
+180,Naraina Vihar
+181,Delhi Cantt
+182,Durgabai Deshmukh South Campus
+183,Sir M Vishweshwaraiah Moti Bagh
+184,Bhikaji Cama Place
+185,Sarojini Nagar
+186,South Extension
+187,Vinoba Puri
+188,Ashram
+189,Sarai Kale Khan Nizamuddin
+190,Mayur Vihar Pocket 1
+191,Trilokpuri Sanjay Lake
+192,East Vinod Nagar Mayur Vihar II
+193,Mandawali West Vinod Nagar
+194,IP Extension
+195,Karkarduma Court
+196,Krishna Nagar
+197,East Azad Nagar
+198,Jafrabad
+199,Maujpur Babarpur
+200,Gokulpuri
+201,Johri Enclave
+202,Shiv Vihar
+203,Dabri Mor Janakpuri South
+204,Dashrath Puri
+205,Palam
+206,Sadar Bazar Cantonment
+207,Terminal 1 IGI Airport
+208,Shankar Vihar
+209,Vasant Vihar
+210,Munirka
+211,RK Puram
+212,IIT
+213,Panchsheel Park
+214,Chirag Delhi
+215,Greater Kailash
+216,Nehru Enclave
+217,Okhla NSIC
+218,Sukhdev Vihar
+219,Jamia Millia Islamia
+220,Okhla Vihar
+221,Jasola Vihar Shaheen Bagh
+222,Kalindi Kunj
+223,Okhla Bird Sanctuary
+224,Nangli
+225,Najafgarh
+226,Dhansa Bus Stand
+227,Shivaji Stadium
+228,Dhaula Kuan
+229,Delhi Aerocity
+230,Airport T3
+231,Noida Sector 51
+232,Noida Sector 50
+233,Noida Sector 76
+234,Noida Sector 101
+235,Noida Sector 81
+236,NSEZ
+237,Noida Sector 83
+238,Noida Sector 137
+239,Noida Sector 142
+240,Noida Sector 143
+241,Noida Sector 144
+242,Noida Sector 145
+243,Noida Sector 146
+244,Noida Sector 147
+245,Noida Sector 148
+246,Knowledge Park II
+247,Pari Chowk
+248,Alpha 1
+249,Delta 1
+250,GNIDA Office
+251,Depot Station
+252,Gurugram Sector 55-56
+253,Gurugram Sector 54 Chowk
+254,Gurugram Sector 53-54
+255,Gurugram Sector 42-43
+256,DLF Phase 1
+257,DLF Phase 2
+258,DLF Phase 3
+259,Moulsari Avenue
+260,Cyber City
+261,Belvedere Towers
