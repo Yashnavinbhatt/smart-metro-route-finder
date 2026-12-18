@@ -113,6 +113,49 @@ class RouteFinderTest {
         assertNotNull(finder.fastest(id("Central"), id("Harbor"), 5));
     }
 
+    @Test
+    void fastestRouteWithTwoInterchangesKeepsTheCorrectLines() {
+        Route route = finder.fastest(id("Tech Park"), id("Sunrise"), 5);
+
+        assertNotNull(route);
+        assertEquals(List.of(id("Tech Park"), id("Airport"), id("Lake View"),
+                id("University"), id("Hospital"), id("Mall Road"), id("Sunrise")), route.stations);
+        assertEquals(List.of("Red", "Red", "Blue", "Green", "Green", "Green"), route.lineUsed);
+        assertEquals(2, route.interchanges);
+        assertEquals(25, route.travelMinutes);
+    }
+
+    @Test
+    void invalidStationIdsGiveNoRoute() {
+        int central = id("Central");
+        int unknown = -1;
+        assertFalse(graph.stations.containsKey(unknown));
+
+        assertAll(
+                () -> assertEquals(List.of(), finder.fewestStops(unknown, central)),
+                () -> assertNull(finder.fastest(unknown, central, 5)),
+                () -> assertEquals(List.of(), finder.fewestStops(central, unknown)),
+                () -> assertNull(finder.fastest(central, unknown, 5)),
+                () -> assertEquals(List.of(), finder.fewestStops(unknown, unknown)),
+                () -> assertNull(finder.fastest(unknown, unknown, 5))
+        );
+    }
+
+    @Test
+    void bothSearchesAvoidMultipleClosedStations() {
+        finder.closeStation(id("Lake View"));
+        finder.closeStation(id("Zoo"));
+        List<Integer> detour = List.of(id("Central"), id("Park Street"), id("Old Town"),
+                id("Riverside"), id("Museum"), id("University"), id("Stadium"), id("Harbor"));
+
+        assertEquals(detour, finder.fewestStops(id("Central"), id("Harbor")));
+        Route route = finder.fastest(id("Central"), id("Harbor"), 5);
+        assertNotNull(route);
+        assertEquals(detour, route.stations);
+        assertEquals(2, route.interchanges);
+        assertEquals(26, route.travelMinutes);
+    }
+
     // ---------- Fare ----------
 
     @Test
