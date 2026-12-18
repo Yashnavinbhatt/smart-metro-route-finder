@@ -17,7 +17,8 @@ public class RouteFinder {
 
     // ---------- BFS: fewest stops ----------
     public List<Integer> fewestStops(int source, int destination) {
-        if (closed.contains(source) || closed.contains(destination)) return new ArrayList<>();
+        if (!graph.stations.containsKey(source) || !graph.stations.containsKey(destination)
+                || closed.contains(source) || closed.contains(destination)) return new ArrayList<>();
 
         Queue<Integer> queue = new ArrayDeque<>();
         Map<Integer, Integer> parent = new HashMap<>();
@@ -86,7 +87,8 @@ public class RouteFinder {
 
     // Returns null if no route exists
     public Route fastest(int source, int destination, int interchangePenalty) {
-        if (closed.contains(source) || closed.contains(destination)) return null;
+        if (!graph.stations.containsKey(source) || !graph.stations.containsKey(destination)
+                || closed.contains(source) || closed.contains(destination)) return null;
 
         PriorityQueue<Entry> pq = new PriorityQueue<>(Comparator.comparingInt((Entry e) -> e.cost));
         Map<String, Integer> dist = new HashMap<>();
